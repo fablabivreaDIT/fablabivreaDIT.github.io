@@ -59,7 +59,7 @@ Ecco i pezzi che lo compongono:
 Ed ecco una sua foto! È un po’ in déshabillé ma provvederemo a vestirlo meglio a breve! 
 …vero?
 
-<img width="2040" height="1536" alt="presenze_fablab" src="https://github.com/user-attachments/assets/c81edfaf-5b2d-4113-adea-95d332595cf3" />
+<img width="1020" height="768" alt="presenze_fablab" src="https://github.com/user-attachments/assets/c81edfaf-5b2d-4113-adea-95d332595cf3" />
 
 ---
 
